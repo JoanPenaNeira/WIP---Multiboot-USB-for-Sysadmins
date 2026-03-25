@@ -57,11 +57,16 @@ Práctica sobre la creación y configuración de un pendrive **Multiboot** media
 ## Capturas del proceso
 
 1. **Menú BIOS** del portátil para seleccionar el dispositivo de arranque
-2. **Menú Ventoy** con la lista de ISOs disponibles
-3. **Arranque de Ubuntu** desde el pendrive
-4. **Arranque de Arch Linux** como verificación de funcionamiento
+<img width="884" height="399" alt="image" src="https://github.com/user-attachments/assets/3122774b-12e1-4b76-a9dd-5e9f054d5526" />
 
-> **Nota:** La ISO de **HirensBoot** presentó problemas al ejecutarse, por lo que se utilizó Arch Linux como comprobación alternativa.
+2. **Menú Ventoy** con la lista de ISOs disponibles
+<img width="884" height="399" alt="image" src="https://github.com/user-attachments/assets/fa033f94-f4da-4ea6-8ab9-1b61c348e99e" />
+
+3. **Arranque de Ubuntu** desde el pendrive
+<img width="884" height="399" alt="image" src="https://github.com/user-attachments/assets/7f83b27f-4c36-4b6a-9ce7-f098b39f0823" />
+
+4. **Arranque de Arch Linux** como verificación de funcionamiento
+<img width="884" height="399" alt="image" src="https://github.com/user-attachments/assets/753be71e-2cd4-44eb-9a82-d0050d561e7b" />
 
 ---
 
